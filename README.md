@@ -1,5 +1,7 @@
 # Move2Solve
 
+Here you can play with my program: https://move2solve.pages.dev/
+
 ## Why?
 This project started from my experience as a math tutor. I saw a lot of my student struggling to understand the rules of algebra and I wondered for some time how to help the highschooler be more confident on this topic and my first idea was this. Create a environment where the algebraic expression are dynamic as they should be and not static symbol on a sheet of paper. 
 I think this method could contribute to make students visualize in the right way expressions.
